@@ -1,0 +1,15 @@
+BANGKOK CENTRAL CLINIC
+Sukhumvit Road, Bangkok, Thailand
+
+MEDICAL RECEIPT
+Receipt No: BCC-77120
+Date: 2026-11-28
+Patient: Rahul Verma (tourist)
+Treatment: Food poisoning, IV fluids, observation 6 hours
+
+Consultation                     INR 4,800
+IV fluids and medicines          INR 9,600
+Observation room                 INR 6,100
+Total payable                    INR 20,500
+
+Amounts converted to INR for the demo. Synthetic document.

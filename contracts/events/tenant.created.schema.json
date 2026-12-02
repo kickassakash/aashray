@@ -1,0 +1,27 @@
+{
+  "$id": "insurehub/events/tenant.created",
+  "title": "tenant.created",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "tenantId": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "kind": {
+      "type": "string",
+      "enum": [
+        "insurer",
+        "platform"
+      ]
+    }
+  },
+  "required": [
+    "tenantId",
+    "name",
+    "kind"
+  ],
+  "additionalProperties": false
+}

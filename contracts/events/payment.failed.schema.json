@@ -1,0 +1,23 @@
+{
+  "$id": "insurehub/events/payment.failed",
+  "title": "payment.failed",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "paymentId": {
+      "type": "string"
+    },
+    "reference": {
+      "type": "string"
+    },
+    "reason": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "paymentId",
+    "reference",
+    "reason"
+  ],
+  "additionalProperties": false
+}

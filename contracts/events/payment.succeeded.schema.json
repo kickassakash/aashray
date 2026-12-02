@@ -1,0 +1,39 @@
+{
+  "$id": "insurehub/events/payment.succeeded",
+  "title": "payment.succeeded",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "paymentId": {
+      "type": "string"
+    },
+    "reference": {
+      "type": "string"
+    },
+    "purpose": {
+      "type": "string",
+      "enum": [
+        "premium",
+        "payout"
+      ]
+    },
+    "amount": {
+      "type": "number"
+    },
+    "customerId": {
+      "type": "string"
+    },
+    "tenantId": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "paymentId",
+    "reference",
+    "purpose",
+    "amount",
+    "customerId",
+    "tenantId"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,36 @@
+{
+  "$id": "insurehub/events/product.published",
+  "title": "product.published",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "productId": {
+      "type": "string"
+    },
+    "tenantId": {
+      "type": "string"
+    },
+    "line": {
+      "type": "string",
+      "enum": [
+        "health",
+        "motor",
+        "travel"
+      ]
+    },
+    "name": {
+      "type": "string"
+    },
+    "version": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "productId",
+    "tenantId",
+    "line",
+    "name",
+    "version"
+  ],
+  "additionalProperties": false
+}

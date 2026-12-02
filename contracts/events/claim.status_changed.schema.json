@@ -1,0 +1,35 @@
+{
+  "$id": "insurehub/events/claim.status_changed",
+  "title": "claim.status_changed",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "claimId": {
+      "type": "string"
+    },
+    "claimNumber": {
+      "type": "string"
+    },
+    "tenantId": {
+      "type": "string"
+    },
+    "customerId": {
+      "type": "string"
+    },
+    "from": {
+      "type": "string"
+    },
+    "to": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "claimId",
+    "claimNumber",
+    "tenantId",
+    "customerId",
+    "from",
+    "to"
+  ],
+  "additionalProperties": false
+}

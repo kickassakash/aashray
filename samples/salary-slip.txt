@@ -1,0 +1,20 @@
+NIMBUS SOFTWARE PVT LTD
+Salary slip for October 2026
+
+Employee: Priya Sharma          Employee ID: NS-20417
+Designation: Senior Product Designer
+
+Earnings                         Amount (INR)
+Basic pay                        75,000
+House rent allowance             30,000
+Special allowance                40,000
+Gross earnings                  1,45,000
+
+Deductions
+Provident fund                    9,000
+Professional tax                    200
+Income tax (TDS)                 18,500
+
+Net pay                         1,17,300
+
+Synthetic salary slip for the Aashray demo.

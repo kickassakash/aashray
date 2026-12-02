@@ -1,0 +1,76 @@
+{
+  "$id": "insurehub/events/policy.issued",
+  "title": "policy.issued",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "policyId": {
+      "type": "string"
+    },
+    "policyNumber": {
+      "type": "string"
+    },
+    "tenantId": {
+      "type": "string"
+    },
+    "insurerName": {
+      "type": "string"
+    },
+    "customerId": {
+      "type": "string"
+    },
+    "customerName": {
+      "type": "string"
+    },
+    "customerEmail": {
+      "type": "string"
+    },
+    "productId": {
+      "type": "string"
+    },
+    "productName": {
+      "type": "string"
+    },
+    "line": {
+      "type": "string",
+      "enum": [
+        "health",
+        "motor",
+        "travel"
+      ]
+    },
+    "premium": {
+      "type": "number"
+    },
+    "sumInsured": {
+      "type": "number"
+    },
+    "startDate": {
+      "type": "string"
+    },
+    "endDate": {
+      "type": "string"
+    },
+    "wording": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "policyId",
+    "policyNumber",
+    "tenantId",
+    "insurerName",
+    "customerId",
+    "customerName",
+    "customerEmail",
+    "productId",
+    "productName",
+    "line",
+    "premium",
+    "sumInsured",
+    "startDate",
+    "endDate",
+    "wording"
+  ],
+  "additionalProperties": false
+}

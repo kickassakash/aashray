@@ -1,0 +1,28 @@
+{
+  "name": "insurehub",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "services/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "check:ollama": "node scripts/check-ollama.mjs",
+    "reset": "node scripts/reset.mjs",
+    "storage:migrate": "node --disable-warning=ExperimentalWarning --import tsx scripts/migrate-files-to-azure.ts",
+    "smoke": "node --disable-warning=ExperimentalWarning --import tsx scripts/smoke.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "contracts": "node --disable-warning=ExperimentalWarning --import tsx scripts/contracts.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "@types/node": "^22.0.0"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "$id": "insurehub/events/ai.claim_scored",
+  "title": "ai.claim_scored",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "claimId": {
+      "type": "string"
+    },
+    "tenantId": {
+      "type": "string"
+    },
+    "score": {
+      "type": "number"
+    },
+    "band": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    "reasons": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "summary": {
+      "type": "string"
+    },
+    "model": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "claimId",
+    "tenantId",
+    "score",
+    "band",
+    "reasons",
+    "summary",
+    "model"
+  ],
+  "additionalProperties": false
+}

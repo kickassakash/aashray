@@ -1,0 +1,22 @@
+CITYCARE MULTISPECIALITY HOSPITAL
+12 MG Road, Pune 411001 | GSTIN 27ABCDE1234F1Z5 (sample)
+
+FINAL INPATIENT BILL
+Bill No: CC/IP/2026/08812
+Bill Date: 2026-11-28
+Patient: Priya Sharma        Age: 34
+Admission: 2026-11-28        Discharge: 2026-11-28
+Diagnosis: Acute appendicitis, laparoscopic appendectomy
+
+Particulars                              Amount (INR)
+Room charges (3 days, twin sharing)          9,000.00
+Surgeon and anaesthetist fees               35,000.00
+Operation theatre charges                   18,500.00
+Medicines and consumables                   12,340.00
+Laboratory and radiology                     6,200.00
+Nursing charges                              4,500.00
+
+Grand Total                                 85,540.00
+Amount Payable                              85,540.00
+
+This is a synthetic bill for the Aashray demo.

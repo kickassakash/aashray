@@ -1,0 +1,31 @@
+{
+  "$id": "insurehub/events/document.extracted",
+  "title": "document.extracted",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "documentId": {
+      "type": "string"
+    },
+    "fields": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string"
+      },
+      "additionalProperties": {}
+    },
+    "confidence": {
+      "type": "number"
+    },
+    "model": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "documentId",
+    "fields",
+    "confidence",
+    "model"
+  ],
+  "additionalProperties": false
+}

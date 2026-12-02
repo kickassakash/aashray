@@ -1,0 +1,15 @@
+SUNRISE DIAGNOSTICS LABORATORY
+Pathology report
+
+Patient: Priya Sharma     Age/Sex: 34 / F     Sample date: 2026-11-28
+
+Test                         Result      Reference range
+Fasting blood sugar          92 mg/dL    70 - 100
+HbA1c                        5.3 %       below 5.7
+Total cholesterol            176 mg/dL   below 200
+Haemoglobin                  13.1 g/dL   12 - 15
+Blood pressure (recorded)    118/76
+
+Impression: values within normal limits.
+
+Synthetic report for the Aashray demo.

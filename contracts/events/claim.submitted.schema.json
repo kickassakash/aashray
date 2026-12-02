@@ -1,0 +1,67 @@
+{
+  "$id": "insurehub/events/claim.submitted",
+  "title": "claim.submitted",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "claimId": {
+      "type": "string"
+    },
+    "claimNumber": {
+      "type": "string"
+    },
+    "policyId": {
+      "type": "string"
+    },
+    "tenantId": {
+      "type": "string"
+    },
+    "customerId": {
+      "type": "string"
+    },
+    "line": {
+      "type": "string",
+      "enum": [
+        "health",
+        "motor",
+        "travel"
+      ]
+    },
+    "amountClaimed": {
+      "type": "number"
+    },
+    "incidentDate": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "documentIds": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "policyStartDate": {
+      "type": "string"
+    },
+    "sumInsured": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "claimId",
+    "claimNumber",
+    "policyId",
+    "tenantId",
+    "customerId",
+    "line",
+    "amountClaimed",
+    "incidentDate",
+    "description",
+    "documentIds",
+    "policyStartDate",
+    "sumInsured"
+  ],
+  "additionalProperties": false
+}

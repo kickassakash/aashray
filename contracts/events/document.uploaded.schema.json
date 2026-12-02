@@ -1,0 +1,53 @@
+{
+  "$id": "insurehub/events/document.uploaded",
+  "title": "document.uploaded",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "documentId": {
+      "type": "string"
+    },
+    "ownerId": {
+      "type": "string"
+    },
+    "tenantId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "kind": {
+      "type": "string",
+      "enum": [
+        "claim_evidence",
+        "policy_schedule"
+      ]
+    },
+    "filename": {
+      "type": "string"
+    },
+    "mimeType": {
+      "type": "string"
+    },
+    "sha256": {
+      "type": "string"
+    },
+    "reference": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "documentId",
+    "ownerId",
+    "tenantId",
+    "kind",
+    "filename",
+    "mimeType",
+    "sha256",
+    "reference"
+  ],
+  "additionalProperties": false
+}

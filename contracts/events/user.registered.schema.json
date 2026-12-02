@@ -1,0 +1,31 @@
+{
+  "$id": "insurehub/events/user.registered",
+  "title": "user.registered",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "userId": {
+      "type": "string"
+    },
+    "tenantId": {
+      "type": "string"
+    },
+    "role": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "userId",
+    "tenantId",
+    "role",
+    "email",
+    "name"
+  ],
+  "additionalProperties": false
+}

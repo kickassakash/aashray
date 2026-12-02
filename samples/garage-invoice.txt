@@ -1,0 +1,18 @@
+SPEEDFIX AUTO WORKS
+Plot 44, Industrial Area, Bengaluru 560058
+
+TAX INVOICE
+Invoice No: SF-23091
+Date: 28/11/2026
+Vehicle: KA-01-AB-1234 (Hatchback, 1197 cc)
+Job: Front bumper and headlamp replacement after collision
+
+Front bumper assembly                      14,200.00
+Headlamp (right)                            7,850.00
+Paint and labour                            6,400.00
+Wheel alignment                               950.00
+Sub total                                  29,400.00
+GST 18%                                     5,292.00
+Total Amount                               34,692.00
+
+Synthetic invoice for the Aashray demo.
